@@ -4,7 +4,7 @@ A small file server (NAS) built on an Ubuntu VM and attached to the `akrem.local
 
 > **Status: work in progress.** The network, DNS, time sync and storage layers are built and verified. The Samba domain join, the shares and the client tests are still in progress (see [Status](#status)). This README only claims results that were actually checked.
 
-**Companion repo:** the Active Directory lab itself (domain controller, client, domain join) is documented in [the AD lab repo](https://github.com/YOUR-USERNAME/YOUR-AD-REPO). Replace this link with the real one.
+**Companion repo:** the Active Directory lab itself (domain controller, client, domain join) is documented in [the AD lab repo](https://github.com/Akrem980/active-directory-home-lab). Replace this link with the real one.
 
 ---
 
